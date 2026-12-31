@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Furkan Direkli | Web Tasarım ve Geliştirme</title>
+  <meta name="description" content="Furkan Direkli: işletmeler için hazır şablon kullanmadan, HTML, CSS ve JavaScript ile hızlı, mobil uyumlu ve arama motoruna uygun web siteleri geliştirir.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar" id="topbar">
+    <div class="wrap bar">
+      <a class="brand" href="#ust" aria-label="Furkan Direkli ana sayfa">
+        <span class="logo">FD</span>
+        <span class="brand-name">Furkan Direkli</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav" id="nav">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#surec">Süreç</a>
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#sss">Sık sorulanlar</a>
+        <a class="nav-cta" href="#iletisim">Teklif al</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="ust">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+        <p class="hero-tag">Web tasarım</p>
+<h1>İşiniz için sade, şık ve hızlı web siteleri.</h1>
+<p class="lead">Markanıza özel tasarlıyor, yayına kadar her adımda yanınızda oluyorum.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#iletisim">Ücretsiz teklif al</a>
+            <a class="btn btn-line" href="tel:+905384355474">0 538 435 54 74</a>
+          </div>
+          <ul class="hero-facts">
+            <li>Mobil uyumlu</li>
+            <li>Hızlı yüklenen</li>
+            <li>Arama motoruna uygun</li>
+          </ul>
+        </div>
+
+        <div class="code-card" aria-label="Kod ve sonuç önizlemesi">
+          <div class="code-head">
+            <div class="tabs" role="tablist">
+              <button class="tab is-on" role="tab" data-file="html">index.html</button>
+              <button class="tab" role="tab" data-file="css">style.css</button>
+              <button class="tab" role="tab" data-file="js">script.js</button>
+            </div>
+          </div>
+          <pre class="code" id="codeView" tabindex="0"></pre>
+          <div class="code-foot">
+            <span class="dot"></span> Her dosya ayrı, düzenli ve okunabilir yazılır
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GÜVEN ŞERİDİ -->
+    <section class="strip">
+      <div class="wrap strip-grid">
+        <div><strong>4</strong><span>farklı sektörde yayınlanan site</span></div>
+        <div><strong>%100</strong><span>elle yazılmış kod, şablonsuz</span></div>
+        <div><strong>Tek elden</strong><span>tasarım, kodlama ve yayına alma</span></div>
+        <div><strong>Mobil öncelikli</strong><span>önce telefonda test edilir</span></div>
+      </div>
+    </section>
+
+    <!-- HİZMETLER -->
+    <section class="section" id="hizmetler">
+      <div class="wrap">
+        <div class="head">
+          <h2>Hizmetler</h2>
+          <p>İşletmenizin ihtiyacına göre kapsamı birlikte belirliyoruz.</p>
+        </div>
+        <div class="services">
+          <article>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg>
+            <h3>Kurumsal tanıtım siteleri</h3>
+            <p>İşletmenizi, hizmetlerinizi ve iletişim bilgilerinizi net anlatan, güven veren siteler.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+            <h3>Mobil uyumlu tasarım</h3>
+            <p>Telefon, tablet ve bilgisayarda aynı kalitede görünen, dokunmaya uygun arayüzler.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+            <h3>Etkileşimli özellikler</h3>
+            <p>3D ürün ve bina görüntüleyici, galeri, açılış animasyonu, randevu ve teklif formları.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+            <h3>Blog ve SEO altyapısı</h3>
+            <p>Google'da bulunabilirlik için doğru başlık yapısı ve içeriği sizin ekleyebileceğiniz blog bölümü.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJELER -->
+    <section class="section alt" id="projeler">
+      <div class="wrap">
+        <div class="head">
+          <h2>Seçilmiş projeler</h2>
+          <p>Farklı sektörler için, her biri kendi ihtiyacına göre tasarlandı.</p>
+        </div>
+
+        <div class="projects">
+
+          <article class="project" style="--c1:#2F5D3A;--c2:#DCE9D2">
+            <div class="mock" aria-hidden="true">
+              <div class="mock-bar"><i></i><i></i><i></i></div>
+              <div class="mock-body">
+                <div class="mock-hero"><b></b><b class="s"></b><span>Hemen Ara</span></div>
+                <div class="mock-row"><u></u><u></u><u></u></div>
+              </div>
+            </div>
+            <div class="p-info">
+              <p class="p-sector">Turizm ve konaklama</p>
+              <h3>Direkli Bağ Evi</h3>
+              <p>Bağ evinin fotoğraf, video ve özelliklerini öne çıkaran tanıtım sitesi. Ziyaretçi, ekranın altındaki sabit düğmeyle iki yetkiliyi tek dokunuşla arayabiliyor.</p>
+              <ul class="tags"><li>Fotoğraf galerisi</li><li>Video bölümü</li><li>Tek dokunuşla arama</li></ul>
+            </div>
+          </article>
+
+          <article class="project" style="--c1:#B5651D;--c2:#F8E3B8">
+            <div class="mock" aria-hidden="true">
+              <div class="mock-bar"><i></i><i></i><i></i></div>
+              <div class="mock-body">
+                <div class="mock-hero"><b></b><b class="s"></b><span>Çeşitler</span></div>
+                <div class="mock-row"><u></u><u></u><u></u></div>
+              </div>
+            </div>
+            <div class="p-info">
+              <p class="p-sector">Gıda markası</p>
+              <h3>Makarna Markası</h3>
+              <p>Makarna çeşitlerinin 3 boyutlu incelenebildiği marka sitesi. Blog bölümü arama motoru görünürlüğünü destekliyor, tüm sayfalar mobil uyumlu.</p>
+              <ul class="tags"><li>3D ürün görüntüleme</li><li>Blog</li><li>Mobil uyumlu</li></ul>
+            </div>
+          </article>
+
+          <article class="project" style="--c1:#243B6B;--c2:#DDE3F0">
+            <div class="mock" aria-hidden="true">
+              <div class="mock-bar"><i></i><i></i><i></i></div>
+              <div class="mock-body">
+                <div class="mock-hero"><b></b><b class="s"></b><span>Teklif al</span></div>
+                <div class="mock-row"><u></u><u></u><u></u></div>
+              </div>
+            </div>
+            <div class="p-info">
+              <p class="p-sector">Mimarlık</p>
+              <h3>Mimarlık Ofisi</h3>
+              <p>Projelerin ve 3 boyutlu bina görüntüleyicinin yer aldığı ofis sitesi. Teklif formu, doldurulan bilgileri doğrudan WhatsApp'a aktarıyor.</p>
+              <ul class="tags"><li>3D bina görüntüleyici</li><li>Proje listesi</li><li>WhatsApp teklif formu</li></ul>
+            </div>
+          </article>
+
+          <article class="project" style="--c1:#1A2250;--c2:#C9D2F5">
+            <div class="mock" aria-hidden="true">
+              <div class="mock-bar"><i></i><i></i><i></i></div>
+              <div class="mock-body">
+                <div class="mock-hero"><b></b><b class="s"></b><span>Randevu</span></div>
+                <div class="mock-row"><u></u><u></u><u></u></div>
+              </div>
+            </div>
+            <div class="p-info">
+              <p class="p-sector">Sağlık ve danışmanlık</p>
+              <h3>Fizyoterapist Sitesi</h3>
+<p>Ferah ve güven veren bir tanıtım sitesi. Tedavi alanları, evde yapılabilecek egzersiz önerileri ve WhatsApp ile randevu özelliği içeriyor.</p></p>
+              <ul class="tags"><li>Açılış animasyonu</li><li>Nefes egzersizi</li><li>Randevu bağlantısı</li></ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+html
+    <!-- NEDEN İŞLETMENİZE ÖZEL SİTE -->
+    <section class="section" id="neden">
+      <div class="wrap">
+        <div class="head">
+          <h2>Neden işletmenize özel site?</h2>
+          <p>Hazır şablon ile işletmenize özel sitenin farkı, ihtiyaçlarınız büyüdükçe belli olur.</p>
+        </div>
+        <div class="compare" role="table" aria-label="Hazır şablon ve işletmenize özel site karşılaştırması">
+          <div class="c-row c-head" role="row">
+            <span role="columnheader"></span>
+            <span role="columnheader">Hazır şablon</span>
+            <span role="columnheader" class="us">İşletmenize özel site</span>
+          </div>
+          <div class="c-row" role="row">
+            <span role="rowheader">Görünüm</span>
+            <span role="cell">Başka sitelerle benzer</span>
+            <span role="cell" class="us">Markanıza özel</span>
+          </div>
+          <div class="c-row" role="row">
+            <span role="rowheader">Yüklenme hızı</span>
+            <span role="cell">Kullanılmayan kodlar da yüklenebilir</span>
+            <span role="cell" class="us">Gereksiz koddan arındırılmış</span>
+          </div>
+          <div class="c-row" role="row">
+            <span role="rowheader">Özel istekler</span>
+            <span role="cell">Şablonun izin verdiği kadar</span>
+            <span role="cell" class="us">3D görüntüleyici, özel animasyon, özel form</span>
+          </div>
+          <div class="c-row" role="row">
+            <span role="rowheader">Barındırma</span>
+            <span role="cell">Çoğunlukla aylık ücretli platform</span>
+            <span role="cell" class="us">Dosyalar size ait, taşınabilir</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- SÜREÇ -->
+<section class="section alt" id="surec">
+  <div class="wrap">
+    <div class="head">
+      <h2>Fikirden yayına, birlikte.</h2>
+      <p>İhtiyaçlarınızı dinliyor, markanıza özel dijital çözümler üretiyorum.</p>
+    </div>
+
+    <ol class="steps">
+      <li>
+        <h3>01. Tanışalım</h3>
+        <p>İşletmenizi, hedeflerinizi ve web sitenizden beklentilerinizi tanıyalım.</p>
+      </li>
+      <li>
+        <h3>02. Tasarlayalım</h3>
+        <p>Markanızın kimliğine uygun, modern ve özgün bir web sitesi hazırlayayım.</p>
+      </li>
+      <li>
+        <h3>03. Geliştirelim</h3>
+        <p>Görüşlerinizi değerlendirelim, gerekli düzenlemeleri yaparak projeyi son haline getirelim.</p>
+      </li>
+      <li>
+        <h3>04. Yayına alalım</h3>
+        <p>Son kontrolleri tamamlayalım ve web sitenizi dijital dünyayla buluşturalım.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+<!--HAKKIMDA-->
+<h2>Hakkımda</h2>
+<p>
+Dijital dünyada güçlü bir ilk izlenim, doğru tasarımla başlar.
+Ben Furkan Direkli. Markalar için estetik, işlevsel ve
+özgün web deneyimleri oluşturuyorum.
+</p>
+<p>
+Tasarımın görselliğini, teknolojinin gücüyle birleştirerek
+her projeye özel dijital çözümler geliştiriyorum. Detaylara
+önem veriyor, sadeliği ve kullanım kolaylığını ön planda tutuyorum.
+</p>
+<p>
+Her projede amacım aynı: Markanızın dijital kimliğini
+güçlendiren, profesyonel ve akılda kalıcı bir web sitesi sunmak.
+</p>
+
+<!-- SSS -->
+<section class="section alt" id="sss">
+  <div class="wrap narrow">
+    <div class="head">
+      <h2>Merak Ettikleriniz</h2>
+      <p>Web tasarım hizmetlerim hakkında sıkça sorulan sorular.</p>
+    </div>
+
+    <details>
+      <summary>Web sitem mobil cihazlarla uyumlu olacak mı?</summary>
+      <p>Evet. Hazırladığım web siteleri telefon, tablet ve bilgisayar ekranlarına uyumlu olacak şekilde tasarlanır. Böylece ziyaretçileriniz her cihazda rahat bir kullanım deneyimi yaşar.</p>
+    </details>
+    <details>
+      <summary>Web sitem işletmeme özel mi hazırlanacak?</summary>
+      <p>Kesinlikle. İşletmenizin faaliyet alanına, ihtiyaçlarına ve kurumsal kimliğine uygun özgün tasarımlar hazırlarım. Amacım markanızı en iyi şekilde yansıtan bir web sitesi oluşturmaktır.</p>
+    </details>
+    <details>
+      <summary>Web sitemde WhatsApp ve iletişim bağlantıları olacak mı?</summary>
+      <p>Evet. İhtiyacınıza göre WhatsApp, telefon, e-posta ve sosyal medya bağlantıları ekleyebilirim. Böylece potansiyel müşterileriniz size kolayca ulaşabilir.</p>
+    </details>
+    <details>
+      <summary>Web sitem Google'da görünecek mi?</summary>
+      <p>Sitenizi temel SEO düzenlemelerine uygun şekilde hazırlarım. Başlıklar, açıklamalar, sayfa yapısı ve mobil uyumluluk gibi unsurlara dikkat ederim. Google'daki sıralama ise birçok farklı faktöre bağlıdır.</p>
+    </details>
+    <details>
+      <summary>Web sitesi ne kadar sürede tamamlanır?</summary>
+      <p>Projenin kapsamına, sayfa sayısına ve talep edilen özelliklere göre teslim süresi değişir. Proje başlangıcında tahmini süreyi sizinle paylaşırım.</p>
+    </details>
+    <details>
+      <summary>Web sitesi fiyatları nasıl belirleniyor?</summary>
+      <p>Fiyatlandırma; tasarımın kapsamına, sayfa sayısına ve özel taleplerinize göre belirlenir. İhtiyaçlarınızı değerlendirdikten sonra size özel fiyat teklifi sunarım.</p>
+    </details>
+    <details>
+      <summary>Web sitem yayına nasıl alınacak?</summary>
+      <p>Gerekli kontrolleri tamamladıktan sonra web sitenizi GitHub ve Netlify altyapısıyla yayına alabilirim. Böylece siteniz internet üzerinden ziyaret edilebilir hale gelir.</p>
+    </details>
+  </div>
+</section>
+
+ 
+<!-- İLETİŞİM -->
+<section class="section contact" id="iletisim">
+  <div class="wrap contact-grid">
+
+    <div class="contact-text">
+      <h2>Hayalinizdeki Web Sitesini Birlikte Tasarlayalım</h2>
+
+      <p>
+        İşletmenizi dijital dünyada daha güçlü temsil edecek
+        bir web sitesi mi istiyorsunuz?
+        Projenizi benimle paylaşın, ihtiyaçlarınıza uygun
+        çözümleri birlikte değerlendirelim.
+      </p>
+
+      <a class="phone" href="tel:+905384355474">
+        0 538 435 54 74
+      </a>
+    </div>
+
+    <form class="form" id="teklifForm" novalidate>
+
+      <label>Adınız Soyadınız
+        <input
+          type="text"
+          id="ad"
+          autocomplete="name"
+          placeholder="Adınızı ve soyadınızı yazın"
+          required>
+      </label>
+      <label>Hangi hizmetle ilgileniyorsunuz?
+        <select id="tur">
+          <option>Kurumsal web sitesi</option>
+          <option>İşletme tanıtım sitesi</option>
+          <option>E-ticaret web sitesi</option>
+          <option>Randevu ve iletişim formlu site</option>
+          <option>Mevcut web sitesini yenileme</option>
+          <option>Özel web tasarım projesi</option>
+          <option>Henüz karar vermedim</option>
+        </select>
+      </label>
+      <label>Projeniz hakkında bilgi verin
+        <textarea
+          id="mesaj"
+          rows="4"
+          placeholder="İşletmenizi, beklentilerinizi ve web sitenizde olmasını istediğiniz özellikleri anlatın.">
+        </textarea>
+      </label>
+
+      <p class="form-err" id="formErr" role="alert"></p>
+
+      <button class="btn btn-primary" type="submit">
+        WhatsApp ile Teklif Al
+      </button>
+
+    </form>
+  </div>
+</section>
+
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot">
+      <span>© <span id="yil">2026</span> Furkan Direkli</span>
+      <span>Web tasarım ve geliştirme</span>
+      <a href="tel:+905384355474">0 538 435 54 74</a>
+    </div>
+  </footer>
+
+  <a class="float-call" href="tel:+905384355474" aria-label="Furkan Direkli'yi ara">Hemen Ara</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
